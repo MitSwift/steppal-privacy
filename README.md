@@ -6,4 +6,4 @@ https://mitswift.github.io/steppal-privacy/
 
 The page is `index.html`. To change the policy, edit it and update the effective date.
 
-Questions about the policy can be raised in this repository's Issues.
+Questions about the policy can be sent to steppalapp@gmail.com.
